@@ -1,0 +1,7 @@
+# geração do mapa
+shapely>=2.0
+pillow>=10.0
+
+# verificação do arquivo gerado (scripts/verify_xlsx.py)
+openpyxl>=3.1
+oletools>=0.60

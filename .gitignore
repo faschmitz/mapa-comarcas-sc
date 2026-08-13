@@ -1,0 +1,11 @@
+# dados baixados/derivados — regenerados pelo pipeline
+dados/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# arquivos de lock do Excel
+~$*
